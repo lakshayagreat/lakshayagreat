@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Lakshaya 👋
 
-<!--
-**lakshayagreat/lakshayagreat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Associate DevOps Engineer (Trainee)** from New Delhi, India.
+I like turning manual work into automated, repeatable deployments on AWS.
 
-Here are some ideas to get you started:
+### Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it does | Built with |
+|---|---|---|
+| [DeskOps](https://github.com/lakshayagreat/DeskOps) (in progress) | IT ticketing platform running on Kubernetes, with automated deployments and daily database backups | AWS EKS, Terraform, Docker, GitHub Actions, PostgreSQL |
+| [Todo App on AWS](https://github.com/lakshayagreat/todo-node-aws) | Full-stack app that deploys itself on every push to `main` | AWS ECS Fargate, Terraform, Docker, GitHub Actions, DynamoDB |
+
+### Tools I use
+
+- **Cloud:** AWS
+- **CI/CD:** GitHub Actions, Jenkins
+- **Infrastructure as Code:** Terraform
+- **Containers:** Docker, Kubernetes
+- **Languages and tools:** Python, Linux, Git
+
+### Currently learning
+
+Kubernetes on Amazon EKS, monitoring, and cloud security.
+
+### Connect
+
+[LinkedIn](https://www.linkedin.com/in/lakshayasharma-devops/) | [Email](mailto:lakshaya.sharma.dev@gmail.com)
