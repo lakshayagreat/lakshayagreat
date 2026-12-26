@@ -1,6 +1,6 @@
 # Hi, I'm Lakshaya 👋
 
-**Associate DevOps Engineer (Trainee)** from New Delhi, India.
+**Associate DevOps Engineer** from New Delhi, India.
 I like turning manual work into automated, repeatable deployments on AWS.
 
 ### Projects
