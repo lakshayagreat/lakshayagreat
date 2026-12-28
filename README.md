@@ -8,7 +8,30 @@
   <a href="https://lakshayagreat.github.io/Static-velocity-site/"><img src="https://img.shields.io/badge/Live%20demo-Velocity-222222?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live demo"></a>
 </p>
 
-<h3 align="center">Hi 👋 I turn manual work into automated, repeatable deployments on AWS.</h3>
+<h3 align="center">I turn manual work into automated, repeatable deployments on AWS.</h3>
+
+<p align="center">
+  <a href="#-about-me">About</a> •
+  <a href="#-featured-projects">Projects</a> •
+  <a href="#-project-gallery">Gallery</a> •
+  <a href="#-problems-i-solved">Problems I solved</a> •
+  <a href="#-skills">Skills</a> •
+  <a href="#-lets-connect">Connect</a>
+</p>
+
+## 👋 About Me
+
+```yaml
+name: Lakshaya Sharma
+role: Associate DevOps Engineer
+location: New Delhi, India
+cloud: AWS
+builds_with: [Terraform, Docker, Kubernetes, GitHub Actions]
+learning: [Amazon EKS, monitoring, cloud security]
+rule: If I do it twice, I automate it
+```
+
+I learn by building. I take a small app and work through everything around it: the container, the cloud setup, the pipeline, the logs and the backups. When something breaks, I find out why and write down the fix.
 
 ## 🚀 What I'm Doing Now
 
@@ -48,6 +71,13 @@ flowchart LR
 
 `EKS` `Terraform` `Docker` `GitHub Actions` `Trivy` `PostgreSQL`
 
+**What I built**
+
+- ☁️ Network, EKS cluster, image registry, access roles and monitoring, all in Terraform modules
+- 🤖 Pipelines that build the images, scan them with Trivy, push them to ECR and deploy to EKS
+- 💾 Daily PostgreSQL backups to S3, with a restore workflow that I tested
+- 🚨 Alerts for risky AWS actions, such as deleting a cluster or a storage bucket
+
 **[👉 Open DeskOps](https://github.com/lakshayagreat/DeskOps)**
 
 </details>
@@ -68,6 +98,15 @@ flowchart LR
 
 `ECS Fargate` `Terraform` `Docker` `GitHub Actions` `DynamoDB`
 
+**What I built**
+
+- ⚖️ A load balancer in front of the containers, across two Availability Zones
+- 🏗️ The whole AWS setup in Terraform, so it can be removed and created again
+- 🔑 Short-lived logins from GitHub to AWS instead of saved keys
+- 🎭 An app role that allows only the database actions the app needs
+
+*It is taken down now to avoid AWS costs. The screenshots below are from when it was live.*
+
 **[👉 Open Todo App](https://github.com/lakshayagreat/todo-node-aws)**
 
 </details>
@@ -80,10 +119,77 @@ flowchart LR
 | 🌦️ [**Weather App**](https://github.com/lakshayagreat/Django-weather-app) | Weather for any city, with automated tests | Django, Docker, Jenkins |
 | 🔐 [**Amplify Todo**](https://github.com/lakshayagreat/amplify-vite-react-template) | Serverless app where users see only their own data | AWS Amplify, Cognito, React |
 
+## 📸 Project Gallery
+
+| ✅ Todo App running on AWS | 🤖 Its pipeline after a successful deploy |
+|---|---|
+| <a href="https://github.com/lakshayagreat/todo-node-aws"><img src="https://raw.githubusercontent.com/lakshayagreat/todo-node-aws/main/docs/screenshots/01-live-app.png" alt="Todo app running on AWS"></a> | <a href="https://github.com/lakshayagreat/todo-node-aws"><img src="https://raw.githubusercontent.com/lakshayagreat/todo-node-aws/main/docs/screenshots/05-github-actions-green.png" alt="GitHub Actions deploy finished successfully"></a> |
+
+| 🏎️ Velocity | 🌦️ Weather App |
+|---|---|
+| <a href="https://lakshayagreat.github.io/Static-velocity-site/"><img src="https://raw.githubusercontent.com/lakshayagreat/Static-velocity-site/main/docs/screenshot.jpg" alt="Velocity website"></a> | <a href="https://github.com/lakshayagreat/Django-weather-app"><img src="https://raw.githubusercontent.com/lakshayagreat/Django-weather-app/main/docs/screenshot.png" alt="Weather app with sample data"></a> |
+
+## 🔧 Problems I Solved
+
+*Real issues from my projects. Tap to read.*
+
+<details>
+<summary><b>📦 The deploy could not find the right Docker image</b></summary>
+<br>
+
+- **Problem:** The DeskOps deploy has to pick the newest image from Amazon ECR, but the registry also held images without a tag, and those broke the lookup.
+- **Fix:** I rewrote that step with `jq` to skip untagged images and choose the newest one built from a commit.
+- **Learnt:** Check what an API really returns before building on it.
+
+</details>
+
+<details>
+<summary><b>💨 Todos disappeared after every deployment</b></summary>
+<br>
+
+- **Problem:** The Todo App kept its data in memory, so each new container started empty.
+- **Fix:** I moved the data to DynamoDB and gave the app only the permissions it needs.
+- **Learnt:** Containers come and go, so data has to live outside them.
+
+</details>
+
+<details>
+<summary><b>💾 A backup is only useful if it can be restored</b></summary>
+<br>
+
+- **Problem:** Daily database backups were running, but nothing proved that they worked.
+- **Fix:** I added a restore workflow that confirms the backup file exists, restores it and then checks the tables.
+- **Learnt:** Test the restore, not only the backup.
+
+</details>
+
 ## 🧰 Toolbox
 
 <p align="center">
   <img src="toolbox.svg" alt="AWS, Terraform, Kubernetes, Docker, GitHub Actions, Jenkins, Linux, Python, PostgreSQL, Git" width="100%">
 </p>
+
+## 💡 Skills
+
+| Area | What I work with |
+|---|---|
+| ☁️ **AWS** | EKS, ECS Fargate, ECR, VPC, IAM, S3, DynamoDB, ALB, CloudWatch, CloudTrail, SNS |
+| 🧱 **Infrastructure as Code** | Terraform modules |
+| 🤖 **CI/CD** | GitHub Actions, Jenkins |
+| 📦 **Containers** | Docker, Kubernetes |
+| 🔐 **Security** | Short-lived logins (OIDC), least-privilege roles, image scanning |
+| 💻 **Languages and tools** | Python, SQL, Linux, Git |
+
+## 🌱 My Learning Path
+
+- [x] Deploy containers on ECS Fargate
+- [x] Set up a Kubernetes cluster on Amazon EKS with Terraform
+- [x] Back up and restore a database on Kubernetes
+- [ ] Go deeper into monitoring and alerts
+- [ ] Strengthen cloud security across my projects
+
+## 🤝 Let's Connect
+
+Want to talk about AWS, Terraform or one of these projects? Message me on [LinkedIn](https://www.linkedin.com/in/lakshayasharma-devops/) or [send an email](mailto:lakshaya.sharma.dev@gmail.com).
 
 <p align="center"><b>Thanks for stopping by! ⭐ If a project helped you, a star is always welcome.</b></p>
