@@ -188,6 +188,18 @@ flowchart LR
 - [ ] Go deeper into monitoring and alerts
 - [ ] Strengthen cloud security across my projects
 
+## 🐍 My Contributions
+
+*A snake eats my GitHub contribution graph. It is redrawn every day by [GitHub Actions](.github/workflows/snake.yml).*
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lakshayagreat/lakshayagreat/output/snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lakshayagreat/lakshayagreat/output/snake-light.svg">
+    <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/lakshayagreat/lakshayagreat/output/snake-dark.svg" width="100%">
+  </picture>
+</p>
+
 ## 🤝 Let's Connect
 
 Want to talk about AWS, Terraform or one of these projects? Message me on [LinkedIn](https://www.linkedin.com/in/lakshayasharma-devops/) or [send an email](mailto:lakshaya.sharma.dev@gmail.com).
