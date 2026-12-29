@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/lakshayasharma-devops/"><img src="https://img.shields.io/badge/LinkedIn-lakshayasharma--devops-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
   <a href="mailto:lakshaya.sharma.dev@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-E5B45A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://lakshayagreat.github.io/Static-velocity-site/"><img src="https://img.shields.io/badge/Live%20demo-Velocity-222222?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live demo"></a>
+  <a href="https://lakshayagreat.github.io"><img src="https://img.shields.io/badge/Portfolio-Open%20the%20site-222222?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio website"></a>
 </p>
 
 <h3 align="center">I turn manual work into automated, repeatable deployments on AWS.</h3>
@@ -19,6 +19,8 @@
   <a href="#-lets-connect">Connect</a>
 </p>
 
+<p align="center">🎮 <a href="https://lakshayagreat.github.io"><b>Visit my portfolio</b></a>, where you can run a small Kubernetes cluster and play a DevOps snake game.</p>
+
 ## 👋 About Me
 
 ```yaml
@@ -27,7 +29,7 @@ role: Associate DevOps Engineer
 location: New Delhi, India
 cloud: AWS
 builds_with: [Terraform, Docker, Kubernetes, GitHub Actions]
-learning: [Amazon EKS, monitoring, cloud security]
+learning: [Prometheus, Grafana, Ansible, Argo CD]
 rule: If I do it twice, I automate it
 ```
 
@@ -36,7 +38,7 @@ I learn by building. I take a small app and work through everything around it: t
 ## 🚀 What I'm Doing Now
 
 - 🎫 **Building DeskOps**, an IT ticketing platform on Amazon EKS
-- 🌱 **Learning** Kubernetes on EKS, monitoring and cloud security
+- 🌱 **Learning** Prometheus, Grafana, Ansible and Argo CD
 - 📍 **Based in** New Delhi, India
 
 ## 📈 At a Glance
